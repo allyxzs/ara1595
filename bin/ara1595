@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.cargo/bin:$PATH"
+if [ ! -x target/release/ara1595 ]; then cargo build --release --quiet; fi
+exec target/release/ara1595 "$@"
