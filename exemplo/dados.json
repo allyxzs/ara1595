@@ -1,0 +1,17 @@
+{
+  "gap_threshold_days": 30,
+  "events": [
+    {
+      "date": "2026-01-12",
+      "title": "Contract signed",
+      "kind": "document",
+      "evidence": "contract.pdf"
+    },
+    {
+      "date": "2026-03-01",
+      "title": "Complaint sent",
+      "kind": "document",
+      "evidence": "email"
+    }
+  ]
+}
